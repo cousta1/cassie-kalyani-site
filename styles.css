@@ -1,33 +1,35 @@
-/* Cassie ☽ Kalyānī: warm blush by day, berry plum by night */
+/* Cassie ☽ Kalyānī: ethereal pastel. Pearl, pink-lilac mist, orchid, soft gold */
 
 :root {
-  --tide: #f7efec;        /* warm blush page */
-  --dusk: #efe1e0;        /* raised surfaces, photo frames */
-  --veil: #e3d0d0;        /* hairlines */
-  --mist: #6f5662;        /* secondary text */
-  --pearl: #3a2232;       /* primary text */
-  --seaglass: #9a4a64;    /* labels, rose berry */
-  --moon: #8a3b62;        /* primary buttons, berry */
+  --tide: #fbf5f8;        /* pearl with a blush of pink */
+  --dusk: #f5e7f1;        /* pastel pink-lilac: raised surfaces, photo frames */
+  --veil: #ecdcea;        /* hairlines */
+  --mist: #675266;        /* secondary text */
+  --pearl: #33202f;       /* primary text */
+  --seaglass: #9a5a8e;    /* labels, soft orchid */
+  --moon: #8c5487;        /* primary buttons, orchid plum */
   --on-moon: #ffffff;
-  --ghost-line: #e3d0d0;
-  --gold: #c4955a;        /* stars and ornaments, decorative only */
+  --ghost-line: #ecdcea;
+  --gold: #cfa96e;        /* soft gold: stars and ornaments, decorative only */
+  --aura: linear-gradient(115deg, #f8e2ee 0%, #f0e2f3 50%, #e6e0f5 100%); /* pink to lilac glow */
+  --aura-soft: linear-gradient(115deg, #fbedf4 0%, #f3ebf8 100%);
   --serif: 'Lora', Georgia, serif;
   --sans: 'Jost', system-ui, sans-serif;
 }
 
-/* plum bands */
+/* pink-to-lilac glow bands */
 .night {
-  --tide: #4a2040;
-  --dusk: #5a2c4f;
-  --veil: #6e3d62;
-  --mist: #e6cfdb;
-  --pearl: #fbf3f6;
-  --seaglass: #e9c08f;
-  --moon: #f6dfe9;
-  --on-moon: #4a2040;
-  --ghost-line: #8c5a7e;
-  --gold: #e9c08f;
-  background: var(--tide);
+  --tide: #f0e1f1;
+  --dusk: #e9d6ec;
+  --veil: #dcc8e0;
+  --mist: #5d4860;
+  --pearl: #33202f;
+  --seaglass: #7c4877;
+  --moon: #8c5487;
+  --on-moon: #ffffff;
+  --ghost-line: #cfb4d2;
+  --gold: #b08a4f;
+  background: var(--aura);
   color: var(--pearl);
 }
 
@@ -133,7 +135,7 @@ h3 { font-size: 1.5rem; }
 }
 
 /* ── thread ── */
-.thread { padding: 64px 0; text-align: center; background: var(--dusk); }
+.thread { padding: 64px 0; text-align: center; background: var(--aura-soft, var(--dusk)); }
 .thread-text {
   font-family: var(--sans); font-weight: 300;
   font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.8; letter-spacing: 0.01em;
