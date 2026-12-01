@@ -158,6 +158,7 @@ section { padding: 112px 0; }
 .hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; align-items: center; }
 .hero .lede { margin-top: 24px; }
 .hero .photo { max-width: 420px; justify-self: end; width: 100%; }
+.hero .photo { box-shadow: 0 24px 48px -22px rgba(92, 52, 88, .32), 0 6px 16px -8px rgba(92, 52, 88, .16); } /* soft lilac shadow under the hero photo */
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
   .hero .photo { justify-self: start; max-width: 340px; }
