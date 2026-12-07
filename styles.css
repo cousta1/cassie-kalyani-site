@@ -332,3 +332,9 @@ footer a:hover { color: var(--pearl); }
   .mobile-book .btn { flex: 1; text-align: center; padding: 12px 10px; }
   body:has(.mobile-book) { padding-bottom: 76px; }
 }
+
+/* Kalyānī: the font draws the line over the final ī much wider than the letter; draw a slimmer one (the real ī stays in the text for copying and screen readers) */
+.ki { position: relative; display: inline-block; line-height: 1; -webkit-text-fill-color: transparent; }
+.ki::before { content: "\0131"; position: absolute; left: 0; top: 0; -webkit-text-fill-color: currentColor; }
+.ki::after { content: ""; position: absolute; left: 50%; top: 0.21em; width: 0.3em; height: 0.06em; border-radius: 0.03em; background: currentColor; transform: translateX(-50%); }
+.logo span.ki { color: inherit; margin: 0; }
