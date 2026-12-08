@@ -338,3 +338,7 @@ footer a:hover { color: var(--pearl); }
 .ki::before { content: "\0131"; position: absolute; left: 0; top: 0; -webkit-text-fill-color: currentColor; }
 .ki::after { content: ""; position: absolute; left: 50%; top: 0.21em; width: 0.3em; height: 0.06em; border-radius: 0.03em; background: currentColor; transform: translateX(-50%); }
 .logo span.ki { color: inherit; margin: 0; }
+
+/* About: photo starts at the top next to the long story, and stays in view while reading (desktop) */
+.story.story-top { align-items: start; }
+@media (min-width: 861px) { .story-top .photo { position: sticky; top: 110px; } }
