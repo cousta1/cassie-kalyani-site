@@ -148,8 +148,8 @@ h3 { font-size: 1.5rem; }
 .expect p { color: var(--mist); font-size: 0.95rem; }
 @media (max-width: 640px) { .expect { grid-template-columns: 1fr; gap: 32px; } }
 
-section { padding: 112px 0; }
-@media (max-width: 640px) { section { padding: 64px 0; } }
+section { padding: 80px 0; }
+@media (max-width: 640px) { section { padding: 52px 0; } }
 .section-head { margin-bottom: 48px; }
 .section-head p { margin-top: 14px; }
 
