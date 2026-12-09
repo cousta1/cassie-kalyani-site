@@ -64,6 +64,7 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
   text-decoration: none; letter-spacing: 0.02em; white-space: nowrap;
 }
 .logo span { color: var(--seaglass); margin: 0 0.15em; }
+nav .logo { font-size: 1.7rem; line-height: 1.2; }
 nav ul { list-style: none; display: flex; gap: 22px; align-items: center; }
 nav ul a { text-decoration: none; color: var(--mist); font-size: 0.95rem; }
 nav ul a:not(.nav-book) { display: inline-block; padding: 8px 2px; }
@@ -74,10 +75,19 @@ nav .nav-book {
   padding: 7px 16px; border-radius: 999px; font-weight: 400;
 }
 nav .nav-book:hover { color: var(--on-moon); opacity: .88; }
+nav ul li.show-sm { display: none; }
+.menu summary { list-style: none; cursor: pointer; width: 44px; height: 44px; margin: -4px -11px -4px 0; display: flex; align-items: center; justify-content: center; color: var(--pearl); }
+.menu summary::-webkit-details-marker { display: none; }
+.menu-panel { position: absolute; left: 0; right: 0; top: 100%; background: var(--tide); border-bottom: 1px solid var(--veil); box-shadow: 0 16px 28px -18px rgba(140,84,135,.35); padding: 6px 16px 12px; }
+nav .menu-panel a:not(.nav-book) { display: block; padding: 13px 2px; font-size: 1.1rem; color: var(--pearl); }
+.menu-panel a + a { border-top: 1px solid var(--veil); }
 @media (max-width: 640px) {
   nav ul li.hide-sm { display: none; }
+  nav ul li.show-sm { display: block; }
   nav ul { gap: 14px; }
+  nav .logo { font-size: 1.45rem; }
 }
+@media (max-width: 350px) { nav .logo { font-size: 1.2rem; } }
 
 /* ── type ── */
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; }

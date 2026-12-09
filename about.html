@@ -97,12 +97,30 @@
     <a class="logo" href="index.html">Cassie<span>☽</span>Kalyān<span class="ki">ī</span></a>
     <ul>
       <li class="hide-sm"><a href="index.html#practice">Practice</a></li>
-      <li><a href="about.html" aria-current="page">About</a></li>
+      <li class="hide-sm"><a href="about.html" aria-current="page">About</a></li>
       <li class="hide-sm"><a href="index.html#contact">Contact</a></li>
       <li><a class="nav-book" href="https://app.acuityscheduling.com/schedule.php?owner=40610450" target="_blank" rel="noopener">Book</a></li>
+      <li class="show-sm">
+        <details class="menu">
+          <summary aria-label="Menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+          <div class="menu-panel">
+            <a href="index.html#practice">Practice</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="index.html#faq">FAQs</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+        </details>
+      </li>
     </ul>
   </div>
 </nav>
+<script>
+(function () {
+  var m = document.querySelector('.menu');
+  document.addEventListener('click', function (e) { if (m.open && (!m.contains(e.target) || e.target.closest('.menu-panel a'))) m.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+})();
+</script>
 
 <section style="padding-top:48px">
   <div class="wrap story story-top">
